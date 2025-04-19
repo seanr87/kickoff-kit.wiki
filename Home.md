@@ -1,15 +1,13 @@
 # Kickoff Kit Wiki
 
-Kickoff Kit is a starter toolkit for automating GitHub project setup & maintenance. 
-
-This toolkit aims to be modular and accessible.
+Kickoff Kit is a modular starter toolkit for automating GitHub project setup and task management. All configuration happens through simple YAML and CSV files, so no coding is required to get started.
 
 ---
 
 ## 📘 Table of Contents
 
-- [How to Create a Repo from Terminal](how-to-create-a-repo-from-terminal.md)
-- [How to Create a GitHub Project](how-to-create-a-github-project.md)
-- [How to Import Issues from a CSV](how-to-import-issues-from-csv.md)
-- [Configuration Options](configuration-options.md)
-- [Sample CSV Formats](sample-csv-formats.md)
+- [Create a Repo from Terminal](Create-a-Repo-From-Terminal.md)
+- [Create a Project and Metadata Fields](Create-a-Project-With-Metadata.md)
+- [Import Issues from CSV](Import-Issues-From-CSV.md)
+- [Configuration File Reference](Configuration-Options.md)
+- [Sample CSV Formats](Sample-CSV-Formats.md)
